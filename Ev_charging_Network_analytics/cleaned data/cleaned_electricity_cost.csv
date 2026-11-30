@@ -1,0 +1,221 @@
+Tariff_ID,City,State,Tariff_Month,Electricity_Rate_per_kWh,Demand_Charge_per_kW
+TR0001,Delhi,Delhi,2025-01,5.8,156.93
+TR0002,Delhi,Delhi,2025-02,7.56,100.45
+TR0003,Delhi,Delhi,2025-03,5.2,207.03
+TR0004,Delhi,Delhi,2025-04,8.82,176.34
+TR0005,Delhi,Delhi,2025-05,7.47,148.82
+TR0006,Delhi,Delhi,2025-06,7.68,235.59
+TR0007,Delhi,Delhi,2025-07,8.16,127.45
+TR0008,Delhi,Delhi,2025-08,6.39,193.58
+TR0009,Delhi,Delhi,2025-09,6.81,198.85
+TR0010,Delhi,Delhi,2025-10,5.52,130.5
+TR0011,Delhi,Delhi,2025-11,6.87,167.32
+TR0012,Delhi,Delhi,2025-12,7.16,189.17
+TR0013,Delhi,Delhi,2026-01,6.06,156.06
+TR0014,Delhi,Delhi,2026-02,5.33,206.13
+TR0015,Delhi,Delhi,2026-03,6.76,104.35
+TR0016,Delhi,Delhi,2026-04,7.27,212.92
+TR0017,Delhi,Delhi,2026-05,6.06,148.65
+TR0018,Delhi,Delhi,2026-06,5.48,109.41
+TR0019,Delhi,Delhi,2026-07,5.93,171.84
+TR0020,Delhi,Delhi,2026-08,7.96,201.3
+TR0021,Delhi,Delhi,2026-09,6.44,174.45
+TR0022,Delhi,Delhi,2026-10,9.42,98.97
+TR0023,Mumbai,Maharashtra,2025-01,9.45,172.48
+TR0024,Mumbai,Maharashtra,2025-02,8.34,141.36
+TR0025,Mumbai,Maharashtra,2025-03,6.13,188.61
+TR0026,Mumbai,Maharashtra,2025-04,5.73,210.21
+TR0027,Mumbai,Maharashtra,2025-05,8.9,206.21
+TR0028,Mumbai,Maharashtra,2025-06,8.25,158.3
+TR0029,Mumbai,Maharashtra,2025-07,6.87,175.75
+TR0030,Mumbai,Maharashtra,2025-08,6.23,130.35
+TR0031,Mumbai,Maharashtra,2025-09,7.09,204.79
+TR0032,Mumbai,Maharashtra,2025-10,7.56,228.66
+TR0033,Mumbai,Maharashtra,2025-11,7.14,215.15
+TR0034,Mumbai,Maharashtra,2025-12,9.39,141.98
+TR0035,Mumbai,Maharashtra,2026-01,5.46,94.12
+TR0036,Mumbai,Maharashtra,2026-02,9.38,197.53
+TR0037,Mumbai,Maharashtra,2026-03,5.63,153.44
+TR0038,Mumbai,Maharashtra,2026-04,6.82,202.02
+TR0039,Mumbai,Maharashtra,2026-05,7.82,204.04
+TR0040,Mumbai,Maharashtra,2026-06,8.66,136.37
+TR0041,Mumbai,Maharashtra,2026-07,5.43,122.8
+TR0042,Mumbai,Maharashtra,2026-08,8.68,233.94
+TR0043,Mumbai,Maharashtra,2026-09,5.2,196.47
+TR0044,Mumbai,Maharashtra,2026-10,8.42,121.88
+TR0045,Bengaluru,Karnataka,2025-01,6.4,178.87
+TR0046,Bengaluru,Karnataka,2025-02,5.58,226.04
+TR0047,Bengaluru,Karnataka,2025-03,5.25,115.47
+TR0048,Bengaluru,Karnataka,2025-04,8.83,156.18
+TR0049,Bengaluru,Karnataka,2025-05,9.37,94.12
+TR0050,Bengaluru,Karnataka,2025-06,7.83,195.54
+TR0051,Bengaluru,Karnataka,2025-07,5.67,159.75
+TR0052,Bengaluru,Karnataka,2025-08,7.36,195.99
+TR0053,Bengaluru,Karnataka,2025-09,5.6,142.78
+TR0054,Bengaluru,Karnataka,2025-10,7.35,234.31
+TR0055,Bengaluru,Karnataka,2025-11,8.06,239.44
+TR0056,Bengaluru,Karnataka,2025-12,5.23,223.38
+TR0057,Bengaluru,Karnataka,2026-01,8.73,90.12
+TR0058,Bengaluru,Karnataka,2026-02,8.2,197.72
+TR0059,Bengaluru,Karnataka,2026-03,7.93,124.54
+TR0060,Bengaluru,Karnataka,2026-04,7.14,104.96
+TR0061,Bengaluru,Karnataka,2026-05,9.21,198.78
+TR0062,Bengaluru,Karnataka,2026-06,9.21,119.83
+TR0063,Bengaluru,Karnataka,2026-07,7.39,131.24
+TR0064,Bengaluru,Karnataka,2026-08,7.78,184.61
+TR0065,Bengaluru,Karnataka,2026-09,9.32,146.71
+TR0066,Bengaluru,Karnataka,2026-10,8.83,220.98
+TR0067,Hyderabad,Telangana,2025-01,7.21,128.26
+TR0068,Hyderabad,Telangana,2025-02,6.97,205.38
+TR0069,Hyderabad,Telangana,2025-03,8.21,216.48
+TR0070,Hyderabad,Telangana,2025-04,9.22,177.15
+TR0071,Hyderabad,Telangana,2025-05,7.26,103.3
+TR0072,Hyderabad,Telangana,2025-06,6.9,154.12
+TR0073,Hyderabad,Telangana,2025-07,8.89,228.89
+TR0074,Hyderabad,Telangana,2025-08,7.66,227.54
+TR0075,Hyderabad,Telangana,2025-09,5.85,187.48
+TR0076,Hyderabad,Telangana,2025-10,7.31,155.05
+TR0077,Hyderabad,Telangana,2025-11,6.54,206.35
+TR0078,Hyderabad,Telangana,2025-12,5.26,140.92
+TR0079,Hyderabad,Telangana,2026-01,5.99,126.44
+TR0080,Hyderabad,Telangana,2026-02,5.25,190.57
+TR0081,Hyderabad,Telangana,2026-03,5.71,97.79
+TR0082,Hyderabad,Telangana,2026-04,6.66,115.48
+TR0083,Hyderabad,Telangana,2026-05,8.11,189.11
+TR0084,Hyderabad,Telangana,2026-06,7.5,231.82
+TR0085,Hyderabad,Telangana,2026-07,8.68,174.3
+TR0086,Hyderabad,Telangana,2026-08,9.07,131.81
+TR0087,Hyderabad,Telangana,2026-09,7.14,165.92
+TR0088,Hyderabad,Telangana,2026-10,5.84,219.45
+TR0089,Pune,Maharashtra,2025-01,5.9,150.14
+TR0090,Pune,Maharashtra,2025-02,8.35,119.23
+TR0091,Pune,Maharashtra,2025-03,6.46,161.21
+TR0092,Pune,Maharashtra,2025-04,9.14,90.99
+TR0093,Pune,Maharashtra,2025-05,5.63,224.31
+TR0094,Pune,Maharashtra,2025-06,6.58,226.53
+TR0095,Pune,Maharashtra,2025-07,6.72,138.67
+TR0096,Pune,Maharashtra,2025-08,7.85,91.22
+TR0097,Pune,Maharashtra,2025-09,7.16,103.93
+TR0098,Pune,Maharashtra,2025-10,5.32,106.1
+TR0099,Pune,Maharashtra,2025-11,6.83,216.93
+TR0100,Pune,Maharashtra,2025-12,6.88,184.13
+TR0101,Pune,Maharashtra,2026-01,8.62,167.97
+TR0102,Pune,Maharashtra,2026-02,7.57,177.1
+TR0103,Pune,Maharashtra,2026-03,5.61,237.28
+TR0104,Pune,Maharashtra,2026-04,7.22,92.1
+TR0105,Pune,Maharashtra,2026-05,7.21,102.84
+TR0106,Pune,Maharashtra,2026-06,8.86,114.81
+TR0107,Pune,Maharashtra,2026-07,7.63,122.97
+TR0108,Pune,Maharashtra,2026-08,5.95,228.5
+TR0109,Pune,Maharashtra,2026-09,8.43,106.94
+TR0110,Pune,Maharashtra,2026-10,6.53,157.02
+TR0111,Chennai,Tamil Nadu,2025-01,5.4,144.75
+TR0112,Chennai,Tamil Nadu,2025-02,8.98,224.62
+TR0113,Chennai,Tamil Nadu,2025-03,6.85,230.26
+TR0114,Chennai,Tamil Nadu,2025-04,6.49,155.22
+TR0115,Chennai,Tamil Nadu,2025-05,8.38,219.31
+TR0116,Chennai,Tamil Nadu,2025-06,5.54,122.94
+TR0117,Chennai,Tamil Nadu,2025-07,6.66,150.43
+TR0118,Chennai,Tamil Nadu,2025-08,9.01,141.0
+TR0119,Chennai,Tamil Nadu,2025-09,9.34,101.09
+TR0120,Chennai,Tamil Nadu,2025-10,8.71,170.63
+TR0121,Chennai,Tamil Nadu,2025-11,8.06,145.87
+TR0122,Chennai,Tamil Nadu,2025-12,6.0,109.33
+TR0123,Chennai,Tamil Nadu,2026-01,5.8,199.52
+TR0124,Chennai,Tamil Nadu,2026-02,6.52,148.21
+TR0125,Chennai,Tamil Nadu,2026-03,8.3,135.94
+TR0126,Chennai,Tamil Nadu,2026-04,8.8,148.12
+TR0127,Chennai,Tamil Nadu,2026-05,7.52,105.9
+TR0128,Chennai,Tamil Nadu,2026-06,5.4,217.58
+TR0129,Chennai,Tamil Nadu,2026-07,7.01,162.43
+TR0130,Chennai,Tamil Nadu,2026-08,5.28,139.53
+TR0131,Chennai,Tamil Nadu,2026-09,8.59,194.04
+TR0132,Chennai,Tamil Nadu,2026-10,5.91,119.45
+TR0133,Ahmedabad,Gujarat,2025-01,7.97,150.94
+TR0134,Ahmedabad,Gujarat,2025-02,5.38,206.1
+TR0135,Ahmedabad,Gujarat,2025-03,6.5,92.59
+TR0136,Ahmedabad,Gujarat,2025-04,5.77,187.35
+TR0137,Ahmedabad,Gujarat,2025-05,6.33,172.98
+TR0138,Ahmedabad,Gujarat,2025-06,6.85,162.69
+TR0139,Ahmedabad,Gujarat,2025-07,9.29,110.57
+TR0140,Ahmedabad,Gujarat,2025-08,5.34,181.39
+TR0141,Ahmedabad,Gujarat,2025-09,5.89,162.12
+TR0142,Ahmedabad,Gujarat,2025-10,5.39,236.26
+TR0143,Ahmedabad,Gujarat,2025-11,8.8,200.99
+TR0144,Ahmedabad,Gujarat,2025-12,7.98,170.54
+TR0145,Ahmedabad,Gujarat,2026-01,9.2,187.38
+TR0146,Ahmedabad,Gujarat,2026-02,9.19,164.11
+TR0147,Ahmedabad,Gujarat,2026-03,8.23,97.87
+TR0148,Ahmedabad,Gujarat,2026-04,7.47,209.88
+TR0149,Ahmedabad,Gujarat,2026-05,7.31,222.83
+TR0150,Ahmedabad,Gujarat,2026-06,6.33,202.48
+TR0151,Ahmedabad,Gujarat,2026-07,5.73,118.21
+TR0152,Ahmedabad,Gujarat,2026-08,5.27,237.47
+TR0153,Ahmedabad,Gujarat,2026-09,8.85,122.28
+TR0154,Ahmedabad,Gujarat,2026-10,6.4,175.25
+TR0155,Jaipur,Rajasthan,2025-01,8.58,207.55
+TR0156,Jaipur,Rajasthan,2025-02,6.11,213.3
+TR0157,Jaipur,Rajasthan,2025-03,5.21,141.79
+TR0158,Jaipur,Rajasthan,2025-04,7.63,206.2
+TR0159,Jaipur,Rajasthan,2025-05,8.36,109.31
+TR0160,Jaipur,Rajasthan,2025-06,7.07,214.9
+TR0161,Jaipur,Rajasthan,2025-07,8.62,121.19
+TR0162,Jaipur,Rajasthan,2025-08,5.48,92.38
+TR0163,Jaipur,Rajasthan,2025-09,6.57,124.73
+TR0164,Jaipur,Rajasthan,2025-10,6.71,105.92
+TR0165,Jaipur,Rajasthan,2025-11,6.98,92.97
+TR0166,Jaipur,Rajasthan,2025-12,5.2,171.34
+TR0167,Jaipur,Rajasthan,2026-01,8.76,103.86
+TR0168,Jaipur,Rajasthan,2026-02,6.36,174.25
+TR0169,Jaipur,Rajasthan,2026-03,8.85,147.53
+TR0170,Jaipur,Rajasthan,2026-04,8.91,104.49
+TR0171,Jaipur,Rajasthan,2026-05,7.95,169.04
+TR0172,Jaipur,Rajasthan,2026-06,8.17,110.3
+TR0173,Jaipur,Rajasthan,2026-07,8.31,92.98
+TR0174,Jaipur,Rajasthan,2026-08,6.96,143.44
+TR0175,Jaipur,Rajasthan,2026-09,7.57,188.72
+TR0176,Jaipur,Rajasthan,2026-10,8.1,158.97
+TR0177,Kolkata,West Bengal,2025-01,8.01,177.45
+TR0178,Kolkata,West Bengal,2025-02,7.2,145.35
+TR0179,Kolkata,West Bengal,2025-03,9.44,136.17
+TR0180,Kolkata,West Bengal,2025-04,8.35,205.79
+TR0181,Kolkata,West Bengal,2025-05,6.44,237.42
+TR0182,Kolkata,West Bengal,2025-06,6.66,121.69
+TR0183,Kolkata,West Bengal,2025-07,9.45,184.66
+TR0184,Kolkata,West Bengal,2025-08,8.37,223.96
+TR0185,Kolkata,West Bengal,2025-09,6.53,201.14
+TR0186,Kolkata,West Bengal,2025-10,6.35,114.52
+TR0187,Kolkata,West Bengal,2025-11,5.23,135.13
+TR0188,Kolkata,West Bengal,2025-12,9.5,190.4
+TR0189,Kolkata,West Bengal,2026-01,8.97,108.97
+TR0190,Kolkata,West Bengal,2026-02,6.22,141.19
+TR0191,Kolkata,West Bengal,2026-03,8.07,116.86
+TR0192,Kolkata,West Bengal,2026-04,6.61,209.13
+TR0193,Kolkata,West Bengal,2026-05,8.56,117.47
+TR0194,Kolkata,West Bengal,2026-06,6.51,135.75
+TR0195,Kolkata,West Bengal,2026-07,6.59,167.57
+TR0196,Kolkata,West Bengal,2026-08,7.77,164.19
+TR0197,Kolkata,West Bengal,2026-09,5.23,112.33
+TR0198,Kolkata,West Bengal,2026-10,5.47,100.97
+TR0199,Lucknow,Uttar Pradesh,2025-01,8.78,150.87
+TR0200,Lucknow,Uttar Pradesh,2025-02,5.67,234.27
+TR0201,Lucknow,Uttar Pradesh,2025-03,6.71,190.74
+TR0202,Lucknow,Uttar Pradesh,2025-04,8.04,104.97
+TR0203,Lucknow,Uttar Pradesh,2025-05,8.79,206.04
+TR0204,Lucknow,Uttar Pradesh,2025-06,8.32,178.97
+TR0205,Lucknow,Uttar Pradesh,2025-07,8.31,181.18
+TR0206,Lucknow,Uttar Pradesh,2025-08,5.67,163.48
+TR0207,Lucknow,Uttar Pradesh,2025-09,7.62,227.68
+TR0208,Lucknow,Uttar Pradesh,2025-10,8.92,161.14
+TR0209,Lucknow,Uttar Pradesh,2025-11,7.55,202.01
+TR0210,Lucknow,Uttar Pradesh,2025-12,8.8,173.0
+TR0211,Lucknow,Uttar Pradesh,2026-01,5.54,137.27
+TR0212,Lucknow,Uttar Pradesh,2026-02,9.42,195.23
+TR0213,Lucknow,Uttar Pradesh,2026-03,7.91,94.05
+TR0214,Lucknow,Uttar Pradesh,2026-04,5.78,197.12
+TR0215,Lucknow,Uttar Pradesh,2026-05,7.78,204.42
+TR0216,Lucknow,Uttar Pradesh,2026-06,5.28,165.59
+TR0217,Lucknow,Uttar Pradesh,2026-07,8.47,147.4
+TR0218,Lucknow,Uttar Pradesh,2026-08,8.98,92.53
+TR0219,Lucknow,Uttar Pradesh,2026-09,8.66,223.51
+TR0220,Lucknow,Uttar Pradesh,2026-10,5.4,169.98

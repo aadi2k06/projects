@@ -1,0 +1,51 @@
+Station_ID,Station_Name,City,State,Zone,Station_Type,Installation_Date,Latitude,Longitude,Capacity_kW,Operating_Status
+ST001,Delhi EV Hub 01,Delhi,Delhi,North,Residential,2024-07-05,25.82954,83.67894,180,Active
+ST002,Mumbai EV Hub 01,Mumbai,Maharashtra,North,Office,2025-09-27,23.85114,85.0626,180,Active
+ST003,Bengaluru EV Hub 01,Bengaluru,Karnataka,East,Office,2023-12-02,27.21333,82.8443,120,Active
+ST004,Hyderabad EV Hub 01,Hyderabad,Telangana,East,Office,2023-09-13,13.01295,81.45152,360,Active
+ST005,Pune EV Hub 01,Pune,Maharashtra,East,Public Parking,2023-01-23,23.78918,78.33061,240,Active
+ST006,Chennai EV Hub 01,Chennai,Tamil Nadu,East,Office,2025-06-04,24.20118,75.83636,120,Active
+ST007,Ahmedabad EV Hub 01,Ahmedabad,Gujarat,South,Highway,2024-02-05,22.26589,84.41829,60,Active
+ST008,Jaipur EV Hub 01,Jaipur,Rajasthan,East,Office,2023-04-02,15.92033,80.12507,240,Active
+ST009,Kolkata EV Hub 01,Kolkata,West Bengal,South,Highway,2024-08-19,13.00626,83.2491,180,Under Maintenance
+ST010,Lucknow EV Hub 01,Lucknow,Uttar Pradesh,South,Highway,2025-03-11,22.61538,77.67292,240,Under Maintenance
+ST011,Delhi EV Hub 02,Delhi,Delhi,South,Public Parking,2025-03-24,14.25306,83.44693,120,Active
+ST012,Mumbai EV Hub 02,Mumbai,Maharashtra,North,Public Parking,2022-10-07,8.54945,85.07602,240,Active
+ST013,Bengaluru EV Hub 02,Bengaluru,Karnataka,South,Residential,2023-01-23,17.71599,81.67236,240,Active
+ST014,Hyderabad EV Hub 02,Hyderabad,Telangana,North,Mall,2022-06-10,21.96858,80.1491,360,Active
+ST015,Pune EV Hub 02,Pune,Maharashtra,North,Residential,2024-03-15,19.63766,81.52363,240,Under Maintenance
+ST016,Chennai EV Hub 02,Chennai,Tamil Nadu,South,Residential,2022-02-13,17.26536,76.14752,120,Active
+ST017,Ahmedabad EV Hub 02,Ahmedabad,Gujarat,East,Public Parking,2022-02-18,9.58355,77.18959,120,Under Maintenance
+ST018,Jaipur EV Hub 02,Jaipur,Rajasthan,South,Office,2024-07-15,19.70775,85.02881,360,Active
+ST019,Kolkata EV Hub 02,Kolkata,West Bengal,South,Office,2023-08-09,11.78955,73.15431,360,Active
+ST020,Lucknow EV Hub 02,Lucknow,Uttar Pradesh,North,Residential,2024-10-08,17.77611,75.31584,360,Active
+ST021,Delhi EV Hub 03,Delhi,Delhi,East,Highway,2023-11-28,17.45697,78.74393,240,Active
+ST022,Mumbai EV Hub 03,Mumbai,Maharashtra,South,Residential,2024-06-01,15.7448,74.16734,120,Active
+ST023,Bengaluru EV Hub 03,Bengaluru,Karnataka,South,Public Parking,2023-05-28,22.60405,76.94757,360,Under Maintenance
+ST024,Hyderabad EV Hub 03,Hyderabad,Telangana,East,Mall,2024-12-26,22.95287,79.81004,240,Active
+ST025,Pune EV Hub 03,Pune,Maharashtra,North,Highway,2023-09-18,17.65226,75.95687,360,Active
+ST026,Chennai EV Hub 03,Chennai,Tamil Nadu,South,Public Parking,2024-03-21,11.98849,86.16318,60,Under Maintenance
+ST027,Ahmedabad EV Hub 03,Ahmedabad,Gujarat,South,Residential,2024-07-17,21.13437,81.91193,180,Active
+ST028,Jaipur EV Hub 03,Jaipur,Rajasthan,West,Residential,2022-04-29,16.84089,73.44918,60,Active
+ST029,Kolkata EV Hub 03,Kolkata,West Bengal,North,Mall,2024-07-13,10.49908,81.96726,60,Under Maintenance
+ST030,Lucknow EV Hub 03,Lucknow,Uttar Pradesh,North,Mall,2025-07-19,20.19554,78.21117,240,Active
+ST031,Delhi EV Hub 04,Delhi,Delhi,South,Highway,2022-08-01,18.19076,85.01067,360,Active
+ST032,Mumbai EV Hub 04,Mumbai,Maharashtra,North,Mall,2023-11-13,18.36135,87.43009,60,Active
+ST033,Bengaluru EV Hub 04,Bengaluru,Karnataka,West,Office,2025-02-04,15.13085,80.92249,120,Under Maintenance
+ST034,Hyderabad EV Hub 04,Hyderabad,Telangana,South,Mall,2022-01-31,25.17373,86.78011,180,Active
+ST035,Pune EV Hub 04,Pune,Maharashtra,South,Office,2023-03-18,22.04647,77.18725,60,Active
+ST036,Chennai EV Hub 04,Chennai,Tamil Nadu,West,Residential,2024-10-14,24.00354,74.48076,240,Under Maintenance
+ST037,Ahmedabad EV Hub 04,Ahmedabad,Gujarat,East,Mall,2022-11-28,19.66351,78.58639,60,Active
+ST038,Jaipur EV Hub 04,Jaipur,Rajasthan,East,Office,2025-02-05,14.83792,87.66523,240,Active
+ST039,Kolkata EV Hub 04,Kolkata,West Bengal,West,Office,2025-06-21,27.40168,75.36788,120,Active
+ST040,Lucknow EV Hub 04,Lucknow,Uttar Pradesh,North,Mall,2023-09-02,28.54522,86.71017,60,Active
+ST041,Delhi EV Hub 05,Delhi,Delhi,East,Public Parking,2022-11-09,18.93282,77.72849,360,Active
+ST042,Mumbai EV Hub 05,Mumbai,Maharashtra,East,Mall,2024-07-15,15.98525,74.27368,240,Active
+ST043,Bengaluru EV Hub 05,Bengaluru,Karnataka,South,Mall,2022-01-08,13.2917,74.71502,360,Active
+ST044,Hyderabad EV Hub 05,Hyderabad,Telangana,East,Public Parking,2022-08-03,12.03915,82.15037,240,Under Maintenance
+ST045,Pune EV Hub 05,Pune,Maharashtra,North,Highway,2023-01-28,24.18132,87.96049,120,Active
+ST046,Chennai EV Hub 05,Chennai,Tamil Nadu,West,Office,2022-07-21,8.68291,76.38263,120,Active
+ST047,Ahmedabad EV Hub 05,Ahmedabad,Gujarat,North,Residential,2025-09-19,18.6785,83.63049,60,Under Maintenance
+ST048,Jaipur EV Hub 05,Jaipur,Rajasthan,West,Office,2022-10-07,24.72373,83.96035,60,Active
+ST049,Kolkata EV Hub 05,Kolkata,West Bengal,East,Highway,2023-08-31,27.22952,79.00222,60,Under Maintenance
+ST050,Lucknow EV Hub 05,Lucknow,Uttar Pradesh,South,Highway,2023-11-16,21.85614,87.70772,180,Active

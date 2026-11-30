@@ -1,0 +1,11 @@
+Item,Details
+Project,EV Charging Network Analytics & Business Intelligence
+Level,Advanced
+Dataset scope,"Synthetic practice data; 15,000 generated transactions plus 15 intentionally duplicated rows"
+Date range,2025-01-01 to 2026-10-31
+Currency,INR (?)
+Important,All records are synthetic and created for learning; not actual company or customer data.
+Data quality practice,"Transactions include controlled missing values, inconsistent category casing, and duplicate rows."
+Relationships,"Transactions -> Stations, Chargers, Customers; Chargers -> Stations; Maintenance -> Chargers/Stations; Electricity_Cost by City + Tariff_Month."
+Suggested grain,One row per charging transaction in Raw_Transactions.
+Note,Station coordinates are illustrative and randomly generated; do not use them for navigation or geographic decisions.
